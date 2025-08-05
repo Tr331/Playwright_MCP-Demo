@@ -1,0 +1,11 @@
+# Playwright MCP Login Test Prompt
+
+Create Playwright MCP test cases for the following scenario. IMPORTANT: You must ONLY create the test case after you have actually run, executed, and verified the entire flow using the Playwright MCP server (not just by reading or assuming the flow). Manual confirmation in the live browser via Playwright MCP is required before any test code is written.
+
+- Start by launching the browser using Playwright MCP.
+- Navigate https://practicetestautomation.com/practice-test-login/.
+- Retrieve the username and password displayed on the page.
+- Manually perform and confirm the entire user flow in the browser (e.g., filling forms, clicking buttons, verifying page transitions and messages).
+- Only after successfully navigating and confirming the flow in the live browser, generate a reusable, well-structured Playwright MCP test script that automates the same scenario.
+- Create a new file named "login_scenario_demo.spec.ts" inside a "tests" folder (i.e., "tests/login_scenario_demo.spec.ts"). Write a login test scenario that includes both positive (valid credentials) and negative (invalid credentials) cases.
+- Ensure the test code is modular, clearly commented, and easy to reuse for similar flows.

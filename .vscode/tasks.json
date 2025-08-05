@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Run Playwright MCP Login Scenario Demo",
+			"command": "npx playwright test tests/login_scenario_demo.spec.ts",
+			"group": "test",
+			"problemMatcher": [
+				"$tsc"
+			]
+		}
+	]
+}
